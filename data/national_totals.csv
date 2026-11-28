@@ -1,0 +1,10 @@
+item,year,value,source
+total_accidents,2024,487707,MoRTH Road Accidents in India 2024 Table 3.6
+total_killed,2024,177175,MoRTH Road Accidents in India 2024 Table 3.6
+pedestrians_killed,2024,36526,MoRTH Road Accidents in India 2024 Table 4.4
+pedestrians_killed,2023,35221,MoRTH Road Accidents in India 2023 (via OpenCity)
+pedestrian_share_pct,2024,20.6,MoRTH Road Accidents in India 2024 Executive Summary
+chennai_accidents,2024,3762,MoRTH Road Accidents in India 2024 Table 6.2
+chennai_killed,2024,542,MoRTH Road Accidents in India 2024 Table 6.3
+chennai_pedestrians_killed,2022,179,Greater Chennai Traffic Police via Citizen Matters
+chennai_total_killed,2022,508,Greater Chennai Traffic Police via Citizen Matters

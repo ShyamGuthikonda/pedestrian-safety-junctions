@@ -1,0 +1,6 @@
+traffic_control,accidents_2023,accidents_2024,killed_2023,killed_2024,injured_2023,injured_2024,share_of_junction_accidents_pct,share_of_junction_deaths_pct,severity_killed_per_100,killed_change_pct
+Traffic light signal,9724,10759,2131,2298,9086,9857,10.97,7.48,21.36,7.84
+Police controlled,9068,8182,2311,2087,8313,7380,8.35,6.8,25.51,-9.69
+Stop sign,5673,5094,2087,1812,5111,4479,5.2,5.9,35.57,-13.18
+Flashing signal / blinker,7747,6174,2354,2095,7654,5867,6.3,6.82,33.93,-11.0
+Uncontrolled,76455,67823,25471,22420,69945,62776,69.18,73.0,33.06,-11.98

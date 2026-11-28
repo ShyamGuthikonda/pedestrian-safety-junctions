@@ -1,0 +1,10 @@
+parameter,value,unit,source_or_status
+irc_design_walking_speed,1.2,m/s,IRC 93 / IRC 103 design speed
+irc_initial_walk_time,7,s,IRC approximate signal design method (initial walking time)
+lane_width,3.5,m,Assumed standard urban lane width
+adult_15th_pct_speed,1.12,m/s,Marisamynathan & Perumal 2014 (Mumbai signalised intersections)
+older_15th_pct_speed,0.95,m/s,Marisamynathan & Perumal 2014 (Mumbai signalised intersections)
+adult_mean_speed,1.205,m/s,Safety Science 2018 mega-city mean crossing speed
+older_mean_speed,1.05,m/s,ASSUMPTION - chosen so 15th percentile = 0.95 m/s with sd 0.10
+kerb_extension_each_side,1.5,m,ASSUMPTION - design option tested
+median_refuge_width,1.5,m,ASSUMPTION - design option tested

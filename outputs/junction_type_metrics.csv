@@ -1,0 +1,6 @@
+junction_type,accidents_2023,accidents_2024,killed_2023,killed_2024,injured_2023,injured_2024,share_of_junction_accidents_pct,share_of_junction_deaths_pct,severity_killed_per_100,killed_change_pct
+T-junction,40440,39115,12311,11138,38189,37809,39.9,36.27,28.48,-9.53
+Y-junction,16417,14795,5773,5028,14677,13252,15.09,16.37,33.98,-12.9
+Four-arm junction,23171,19485,6318,5324,20726,17228,19.88,17.34,27.32,-15.73
+Staggered junction,15457,13175,5540,4970,13812,11535,13.44,16.18,37.72,-10.29
+Roundabout,13182,11462,4412,4252,12705,10535,11.69,13.84,37.1,-3.63

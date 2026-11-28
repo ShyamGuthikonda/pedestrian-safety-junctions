@@ -1,0 +1,6 @@
+scenario,carriageway_m,ped_green_s,stranded_all_pct,stranded_older_pct,stranded_adult_pct,waits_at_refuge_pct,mean_exposure_s,older_share_pct
+baseline,21.0,24.5,6.91,,6.91,0.0,17.51,0
+baseline,21.0,24.5,10.04,38.57,6.9,0.0,17.77,10
+baseline,21.0,24.5,13.19,38.4,6.88,0.0,18.04,20
+baseline,21.0,24.5,16.34,38.27,6.91,0.0,18.31,30
+baseline,21.0,24.5,19.41,38.14,6.95,0.0,18.57,40

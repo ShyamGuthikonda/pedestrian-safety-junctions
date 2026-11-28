@@ -1,0 +1,10 @@
+$ python run_all.py
+Junction crashes 2024: 98,032 | killed: 30,712
+Signalised severity: 21.4 killed/100 | uncontrolled: 33.1 killed/100
+6-lane crosswalk (21.0 m), 20% older pedestrians, 200,000 simulated crossings
+  A. Baseline (IRC 1.2 m/s)     green 24.5 s | stranded 13.19% (older 38.40%)
+  B. Design speed 0.95 m/s      green 29.1 s | stranded  0.56% (older  2.75%)
+  C. Kerb extensions            green 22.0 s | stranded 11.32% (older 33.06%)
+  D. Median refuge island       green 24.5 s | stranded  0.00% (older  0.00%) | wait on refuge 13.2%
+  E. Kerb extensions + refuge   green 22.0 s | stranded  0.00% (older  0.00%) | wait on refuge 11.3%
+Fatality risk: 25 km/h 4.0% | 40 km/h 11.8% | ratio 2.93x

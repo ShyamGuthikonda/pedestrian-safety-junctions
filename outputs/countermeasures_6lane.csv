@@ -1,0 +1,6 @@
+scenario,carriageway_m,ped_green_s,stranded_all_pct,stranded_older_pct,stranded_adult_pct,waits_at_refuge_pct,mean_exposure_s
+A. Baseline (IRC 1.2 m/s),21.0,24.5,13.19,38.4,6.88,0.0,18.04
+B. Design speed 0.95 m/s,21.0,29.1,0.56,2.75,0.01,0.0,18.04
+C. Kerb extensions,18.0,22.0,11.32,33.06,5.89,0.0,15.46
+D. Median refuge island,21.0,24.5,0.0,0.0,0.0,13.19,18.04
+E. Kerb extensions + refuge,18.0,22.0,0.0,0.0,0.0,11.32,15.46
